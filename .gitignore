@@ -1,0 +1,22 @@
+# Java and Maven
+*.class
+*.jar
+*.war
+*.ear
+target/
+build/
+out/
+
+# Logs
+*.log
+hs_err_pid*
+replay_pid*
+
+# IDE and workspace
+.metadata/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
